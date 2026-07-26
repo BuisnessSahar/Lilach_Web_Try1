@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>החבילות שלנו — מחירון | בר-אל מרכז ריפוי וצמיחה</title>
+  <meta name="description" content="מחירון קליניקת בר-אל — השכרת מרחב טיפולי בגמישות מלאה: משמרות שבועיות, כרטיסיות, שעה בודדת וחדר סדנה. ללא התחייבות וללא דמי ביטול." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Reusable koru→ripple motif (defined once) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="koru-glyph" viewBox="0 0 64 64">
+      <path d="M32 59C18 59 8 49 8 34 8 20 19 9 33 9 45 9 54 18 54 29 54 38 47 45 39 45 32 45 27 40 27 33 27 28 31 24 36 24"
+            fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      <path d="M17 52c6 3 13 3 19 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+    <symbol id="ripple-glyph" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M11 24a13 13 0 0 1 26 0" fill="none" stroke="currentColor" stroke-width="2.2" opacity=".6"/>
+      <path d="M5 24a19 19 0 0 1 38 0" fill="none" stroke="currentColor" stroke-width="2" opacity=".3"/>
+    </symbol>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="siteHeader" data-over-hero="true">
+    <div class="container header-inner">
+
+      <a class="brand" href="index.html" aria-label="בר-אל — מרכז ריפוי וצמיחה">
+        <img class="brand-logo" src="assets/logo-mark.png" alt="לוגו בר-אל — מרכז ריפוי וצמיחה" width="55" height="50" />
+        <span class="brand-text">
+          <span class="brand-name">בר-אל</span>
+          <span class="brand-sub">מרכז ריפוי וצמיחה</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="ניווט ראשי">
+        <a href="index.html">ראשי</a>
+        <a href="index.html#about">אודות</a>
+        <a href="index.html#rooms">הקליניקות שלנו</a>
+        <a href="packages.html" aria-current="page">החבילות שלנו</a>
+        <a href="index.html#team">המטפלים שלנו</a>
+        <a class="nav-cta" href="https://www.tor4you.co.il/ed2.asp?siteid=17236&sid=8318A8892A7BB11E&origsid=&origappt=" target="_blank" rel="noopener noreferrer">לתיאום תור</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav aria-label="ניווט נייד">
+      <a href="index.html">ראשי</a>
+      <a href="index.html#about">אודות</a>
+      <a href="index.html#rooms">הקליניקות שלנו</a>
+      <a href="packages.html" aria-current="page">החבילות שלנו</a>
+      <a href="index.html#team">המטפלים שלנו</a>
+      <a class="mobile-cta" href="https://www.tor4you.co.il/ed2.asp?siteid=17236&sid=8318A8892A7BB11E&origsid=&origappt=" target="_blank" rel="noopener noreferrer">לתיאום תור</a>
+    </nav>
+  </div>
+  <div class="mobile-nav-backdrop" id="navBackdrop"></div>
+
+  <!-- No hero on this page → offset the first section so it clears the fixed floating header. -->
+  <main id="top" style="padding-block-start: clamp(1.5rem, 4vw, 3rem);">
+
+    <!-- ===================== PACKAGES · החבילות שלנו =====================
+         Pricing/packages page for the room-rental clinic. Six price cards +
+         notes + a small reference card for the full price-list flyer (drop the
+         real image at assets/packages-pricelist.jpg — it layers over the
+         placeholder automatically, no code change) + an inert lead form
+         (NOT wired to email yet). -->
+    <section class="section packages" id="packages" aria-label="החבילות שלנו — מחירון">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><svg class="koru koru-eyebrow" viewBox="0 0 64 64"><use href="#koru-glyph"/></svg>מחירון</span>
+          <h2 class="text-title">החבילות שלנו</h2>
+          <p class="packages-intro text-body"><span class="text-emphasis">מרחב טיפולי מוכן ומאובזר</span>, להשכרה בגמישות מלאה — בחרו את המסלול שמתאים לקצב העבודה שלכם. כל המחירים אינם כוללים מע״מ.</p>
+        </div>
+
+        <!-- PRICING CARDS -->
+        <ul class="pkg-grid" role="list">
+          <li class="card pkg-card pkg-card--featured">
+            <span class="pkg-badge">מומלץ</span>
+            <span class="pkg-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="12" cy="15" r="3"/><path d="M12 14v1.5l1 .7"/></svg>
+            </span>
+            <h3 class="pkg-name">השכרת משמרת · 6 שעות</h3>
+            <p class="pkg-desc">משמרת שבועית קבועה — 6 שעות</p>
+            <p class="pkg-price"><span class="pkg-amount">550</span><span class="pkg-cur">₪</span></p>
+          </li>
+
+          <li class="card pkg-card">
+            <span class="pkg-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="12" cy="15" r="3"/><path d="M12 14v1.5l1 .7"/></svg>
+            </span>
+            <h3 class="pkg-name">השכרת משמרת · 4 שעות</h3>
+            <p class="pkg-desc">משמרת שבועית קבועה — 4 שעות</p>
+            <p class="pkg-price"><span class="pkg-amount">450</span><span class="pkg-cur">₪</span></p>
+          </li>
+
+          <li class="card pkg-card">
+            <span class="pkg-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h5"/></svg>
+            </span>
+            <h3 class="pkg-name">כרטיסייה · 10 שעות</h3>
+            <p class="pkg-desc">מארז גמיש של 10 שעות שימוש</p>
+            <p class="pkg-price"><span class="pkg-amount">500</span><span class="pkg-cur">₪</span></p>
+          </li>
+
+          <li class="card pkg-card">
+            <span class="pkg-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <h3 class="pkg-name">שעה בודדת</h3>
+            <p class="pkg-desc">השכרה חד-פעמית — שעה אחת</p>
+            <p class="pkg-price"><span class="pkg-amount">55</span><span class="pkg-cur">₪</span></p>
+          </li>
+
+          <li class="card pkg-card">
+            <span class="pkg-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <h3 class="pkg-name">שעה וחצי</h3>
+            <p class="pkg-desc">השכרה חד-פעמית — שעה וחצי</p>
+            <p class="pkg-price"><span class="pkg-amount">75</span><span class="pkg-cur">₪</span></p>
+          </li>
+
+          <li class="card pkg-card">
+            <span class="pkg-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.2"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1M16 13h1a4 4 0 0 1 4 4v3"/></svg>
+            </span>
+            <h3 class="pkg-name">חדר סדנה</h3>
+            <p class="pkg-desc">עד 10 אנשים — עד 4 שעות</p>
+            <p class="pkg-price"><span class="pkg-amount">600</span><span class="pkg-cur">₪</span></p>
+          </li>
+        </ul>
+
+        <!-- NOTES + REFERENCE IMAGE -->
+        <div class="pkg-info">
+          <div class="card pkg-notes-card">
+            <h3 class="text-subtitle">טוב לדעת</h3>
+            <ul class="pkg-notes-list" role="list">
+              <li>המחירים אינם כוללים מע״מ</li>
+              <li>ללא התחייבות</li>
+              <li>ללא דמי ביטול</li>
+              <li><span class="pkg-note-key">ססיה</span> — משמרת קבועה אחת בשבוע, בתשלום חודשי קבוע</li>
+              <li>מרווח של רבע שעה התארגנות במקום — ללא עלות</li>
+              <li>קביעת תורים דרך יומן דיגיטלי פשוט ומהיר</li>
+              <li>אפשרות לגמישות בשעות הססיה</li>
+            </ul>
+            <p class="pkg-parking"><svg class="pkg-parking-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/></svg><span>חניה לשוכרי ססיות: <strong>50 ₪</strong> כולל מע״מ לחודש</span></p>
+          </div>
+
+          <figure class="pkg-ref">
+            <div class="packages-image-frame" role="img" aria-label="מחירון קליניקת בר-אל — טבלת מחירים מלאה לפי סוג השכרה">
+              <span class="packages-placeholder">
+                <span class="packages-ph-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+                </span>
+                <span class="packages-ph-label">מחירון מלא</span>
+              </span>
+            </div>
+            <figcaption>מחירון מלא — קליניקת בר-אל</figcaption>
+          </figure>
+        </div>
+
+        <!-- LEAD FORM (inert — not wired to email yet) -->
+        <div class="pkg-lead">
+          <div class="pkg-lead-head">
+            <h3 class="text-subtitle">מעוניינים לשמוע עוד?</h3>
+            <p class="text-body">השאירו פרטים ונחזור אליכם עם כל המידע והזמינות.</p>
+          </div>
+          <form class="pkg-form" aria-label="טופס יצירת קשר — החבילות שלנו">
+            <div class="field">
+              <label for="pkg-name">שם מלא</label>
+              <input type="text" id="pkg-name" name="name" autocomplete="name" placeholder="השם שלכם">
+            </div>
+            <div class="field">
+              <label for="pkg-phone">טלפון</label>
+              <input type="tel" id="pkg-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="050-0000000">
+            </div>
+            <div class="field">
+              <label for="pkg-msg">הודעה</label>
+              <textarea id="pkg-msg" name="message" rows="4" placeholder="במה נוכל לעזור?"></textarea>
+            </div>
+            <button type="button" class="btn btn-primary btn-block">שליחה</button>
+            <p class="form-note">הטופס אינו מחובר עדיין — נעדכן בקרוב.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="ripple-divider divider-on-dark" aria-hidden="true"><svg class="ripple" viewBox="0 0 48 48"><use href="#ripple-glyph"/></svg></div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-dark" aria-hidden="true"><svg class="koru" viewBox="0 0 64 64"><use href="#koru-glyph"/></svg></span>
+        <span class="brand-name">בר-אל</span>
+        <span class="brand-sub">מרכז ריפוי וצמיחה</span>
+        <p>מרחב טיפולי שקט ופרטי בתל אביב — לנשום, ולצמוח.</p>
+      </div>
+      <nav class="footer-col" aria-label="ניווט תחתון">
+        <h4>ניווט</h4>
+        <a href="index.html#about">אודות</a>
+        <a href="index.html#approach">הגישה הטיפולית</a>
+        <a href="index.html#areas">תחומי טיפול</a>
+        <a href="index.html#team">הצוות</a>
+        <a href="index.html#articles">מאמרים</a>
+      </nav>
+      <div class="footer-col">
+        <h4>יצירת קשר</h4>
+        <a href="index.html#contact"><bdi dir="ltr">03-000-0000</bdi></a>
+        <a href="index.html#contact">hello@bar-el.co.il</a>
+        <a href="index.html#contact">שיחה בוואטסאפ</a>
+        <a href="index.html#contact">רחוב החשמונאים, תל אביב</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 בר-אל · מרכז ריפוי וצמיחה · כל הזכויות שמורות</span>
+      <span class="footer-fine">מס׳ רישיון מטפל: 00000 · שמירה על סודיות ופרטיות · הצהרת נגישות</span>
+    </div>
+  </footer>
+
+  <!-- Header + drawer interactions only (no GSAP/scroll animations on this page). -->
+  <script src="assets/main.js"></script>
+</body>
+</html>
